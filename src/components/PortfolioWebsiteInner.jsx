@@ -186,6 +186,122 @@ const PortfolioWebsiteInner = () => {
                     </div>
                   </div>
                 </div>
+                <div className="col-md-4 filter-item">
+                  <div className="portfolio-box">
+                    <div
+                      style={{
+                        backgroundImage:
+                          "url(/assets/img/portfolio/website/website7.png)",
+                      }}
+                      className="portfolio-box-thumb screen"
+                    >
+                      <a
+                        href="/assets/img/portfolio/website/website7.png"
+                        data-lightbox="portfolio"
+                        data-title="Kettle Klo"
+                      >
+                        <img
+                          className="invisible"
+                          src="/assets/img/portfolio/website/website7.png"
+                          alt="img"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-md-4 filter-item">
+                  <div className="portfolio-box">
+                    <div
+                      style={{
+                        backgroundImage:
+                          "url(/assets/img/portfolio/website/website8.png)",
+                      }}
+                      className="portfolio-box-thumb screen"
+                    >
+                      <a
+                        href="/assets/img/portfolio/website/website8.png"
+                        data-lightbox="portfolio"
+                        data-title="Kettle Klo"
+                      >
+                        <img
+                          className="invisible"
+                          src="/assets/img/portfolio/website/website8.png"
+                          alt="img"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-md-4 filter-item">
+                  <div className="portfolio-box">
+                    <div
+                      style={{
+                        backgroundImage:
+                          "url(/assets/img/portfolio/website/website10.png)",
+                      }}
+                      className="portfolio-box-thumb screen"
+                    >
+                      <a
+                        href="/assets/img/portfolio/website/website10.png"
+                        data-lightbox="portfolio"
+                        data-title="Kettle Klo"
+                      >
+                        <img
+                          className="invisible"
+                          src="/assets/img/portfolio/website/website10.png"
+                          alt="img"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-md-4 filter-item">
+                  <div className="portfolio-box">
+                    <div
+                      style={{
+                        backgroundImage:
+                          "url(/assets/img/portfolio/website/website9.png)",
+                      }}
+                      className="portfolio-box-thumb screen"
+                    >
+                      <a
+                        href="/assets/img/portfolio/website/website9.png"
+                        data-lightbox="portfolio"
+                        data-title="Kettle Klo"
+                      >
+                        <img
+                          className="invisible"
+                          src="/assets/img/portfolio/website/website9.png"
+                          alt="img"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div className="col-md-4 filter-item">
+                  <div className="portfolio-box">
+                    <div
+                      style={{
+                        backgroundImage:
+                          "url(/assets/img/portfolio/website/website11.png)",
+                      }}
+                      className="portfolio-box-thumb screen"
+                    >
+                      <a
+                        href="/assets/img/portfolio/website/website11.png"
+                        data-lightbox="portfolio"
+                        data-title="Kettle Klo"
+                      >
+                        <img
+                          className="invisible"
+                          src="/assets/img/portfolio/website/website11.png"
+                          alt="img"
+                        />
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                 
               </div>
             </div>
             <div className="tab-pane fade" id="nav-step2" role="tabpanel">

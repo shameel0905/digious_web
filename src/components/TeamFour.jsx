@@ -10,11 +10,11 @@ const TeamFour = () => {
                         <div className="col-xl-7">
                             <div className="title-area text-center">
                                 <span data-aos="fade-up" data-aos-delay="500" className="sub-title style2">
-                                    <img src="assets/img/icon/title_left2.svg" alt="shape" />
-                                    Our Team Member
+                                    {/* <img src="assets/img/icon/title_left2.svg" alt="shape" /> */}
+                                    
                                 </span>
                                 <h2 data-aos="fade-up" data-aos-delay="600" className="sec-title style2 text-white">
-                                    Strategic Solutions for Business Growth
+                                    Our Project Manager
                                 </h2>
                             </div>
                         </div>
@@ -23,16 +23,16 @@ const TeamFour = () => {
                         <div data-aos="fade-up" data-aos-delay="700" className="col-lg-4 col-md-6">
                             <div className="team-card style4">
                                 <div className="team-card_img">
-                                    <img src="assets/img/team/team-1-1.png" alt="img" />
+                                    <img src="assets/img/team/Hamdan.jpeg" alt="img" />
                                 </div>
                                 <div className="team-card_wrapp">
                                     <div className="team-card_content">
                                         <h4 className="team-card_title">
-                                            <Link to="/team-details">Darlene Robertson</Link>
+                                            <Link to="/team-details">Hamdan Pirzada</Link>
                                         </h4>
-                                        <span className="team-card_desig">UI UX Designer</span>
+                                        {/* <span className="team-card_desig">UI UX Designer</span> */}
                                     </div>
-                                    <div className="global-social">
+                                    {/* <div className="global-social">
                                         <Link to="#" tabIndex={0}>
                                             <i className="fab fa-facebook-f" />
                                         </Link>
@@ -45,11 +45,11 @@ const TeamFour = () => {
                                         <Link to="#" tabIndex={0}>
                                             <i className="fab fa-linkedin-in" />
                                         </Link>
-                                    </div>
+                                    </div> */}
                                 </div>
                             </div>
                         </div>
-                        <div data-aos="fade-up" data-aos-delay="800" className="col-lg-4 col-md-6">
+                        {/* <div data-aos="fade-up" data-aos-delay="800" className="col-lg-4 col-md-6">
                             <div className="team-card style4">
                                 <div className="team-card_img">
                                     <img src="assets/img/team/team-1-2.png" alt="img" />
@@ -106,7 +106,7 @@ const TeamFour = () => {
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </div> */}
                     </div>
                 </div>
             </div>

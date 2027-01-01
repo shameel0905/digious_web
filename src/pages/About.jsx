@@ -10,6 +10,9 @@ import WhyChoose from "../components/WhyChoose";
 import FooterOne from "../components/FooterOne";
 import Newsletter from "../components/Newsletter";
 import HeroSection from "../components/HeroSection";
+import TeamTwo from "../components/TeamTwo" 
+import TeamFour from "../components/TeamFour" 
+import VideoTestimonials from "../components/VideoTestimonials"
 import Aos from "aos";
 import "aos/dist/aos.css";
 
@@ -62,6 +65,18 @@ const About = () => {
       <div className="space-bottom">
         {/* CounterOne */}
         <CounterOne />
+      </div>
+      <div className="">
+        {/* CounterOne */}
+        <TeamTwo />
+      </div>
+      <div className="space-bottom">
+        {/* CounterOne */}
+        <TeamFour />
+      </div>
+      <div className="space-bottom">
+        {/* CounterOne */}
+        <VideoTestimonials />
       </div>
 
 
